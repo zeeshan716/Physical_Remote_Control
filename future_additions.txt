@@ -1,0 +1,35 @@
+PHYSICAL REMOTE CONTROL (ESP32-C3 SuperMini + ESP-NOW)
+FUTURE ADDITIONS & V2 CUSTOM PCB UPGRADES
+======================================================
+
+1. Battery Voltage / Percentage Monitor on GPIO2 (ADC1_CH2)
+-----------------------------------------------------------
+- Why GPIO2:
+  - ESP32-C3 ADC2 (GPIO5) cannot be used while Wi-Fi / ESP-NOW is active.
+  - ADC1 has 5 channels: GPIO0..GPIO4.
+  - Joystick 1 uses GPIO0 (VRx) and GPIO1 (VRy).
+  - Future Joystick 2 reserves GPIO3 (VRx) and GPIO4 (VRy).
+  - That leaves GPIO2 (ADC1_CH2) free for battery voltage monitoring.
+  - Note: GPIO2 is a strapping pin that expects HIGH or floating/pull-up safe state at boot; check boot behavior with 100k/100k divider (~1.85V-2.1V, which reads logic HIGH > 0.75*VDD or verify with 220k top / 330k bottom if needed so boot strapping stays well above VIH threshold!).
+- Circuit (when added in V2):
+  - Connect a 2-resistor voltage divider AFTER the ON/OFF power switch (`VBAT_SW` -> R_top -> `GPIO2` -> R_bottom -> `GND`) plus a `100 nF` ceramic capacitor from `GPIO2` to `GND` for clean ADC readings.
+  - Because it sits AFTER the ON/OFF switch, battery drain when switched OFF is strictly 0 uA.
+  - Enables low-battery warning LED blinking or telemetry back to the receiver/robot.
+
+2. Second Analog Joystick (Joystick #2)
+---------------------------------------
+- Reserved ESP32-C3 SuperMini pins:
+  - `+5V` silkscreen pin on joystick module -> connect to ESP32-C3 `3V3` rail (NEVER 5V, so ADC inputs stay within 0-3.3V!).
+  - `GND` -> `GND`
+  - `VRx` -> `GPIO3` (`ADC1_CH3`)
+  - `VRy` -> `GPIO4` (`ADC1_CH4`)
+  - `SW`  -> `GPIO7` (digital input with `INPUT_PULLUP`; avoids strapping pins GPIO8/GPIO9).
+
+3. Compact Custom PCB (V2 Enclosure Ready)
+------------------------------------------
+- Shrink empty perfboard spacing into a tight ergonomic handheld PCB layout.
+- Integrate or cleanly footprint:
+  - ESP32-C3 SuperMini (keep ceramic antenna end extending past PCB copper / ground pour edge for maximum ESP-NOW range!).
+  - 1S2P flat LiPo pouch pack (`3.7V`, `2 x 2.04 Wh` in parallel = `~1100 mAh`) + `TP4056` Type-C charger & `DW01A` protection circuit (with optional `Rprog = 2.0k-2.2k` for cooler `~550 mA` charging if desired).
+  - `100 uF - 220 uF` bulk capacitor + `100 nF` decoupling capacitor across SuperMini `5V` (LDO input) and `GND` to absorb ESP-NOW Wi-Fi TX current bursts.
+  - Optional extra user buttons / mode toggle switches / status feedback LEDs on remaining digital pins (`GPIO10`, `GPIO20`, `GPIO21`).

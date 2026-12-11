@@ -1,0 +1,319 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1240" viewBox="0 0 1920 1240">
+<rect x="0" y="0" width="1920" height="1240" fill="#ffffff"/>
+<text x="960" y="50" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#1e2430">ESP-NOW Physical Remote Control — Complete Visual Wiring Diagram</text>
+<text x="960" y="79" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" fill="#556070">1S2P Parallel LiPo Pack (3.7V ~1100mAh)  •  TP4056 Type-C Protected Charger  •  2-Way ON/OFF Switch  •  ESP32-C3 SuperMini  •  KY-023 Joystick (3.3V Safe ADC)</text>
+<text x="245" y="540" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e2430">1S2P LiPo Battery Pack</text>
+<text x="245" y="563" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#556070">(2× 3.7V, 2.04Wh Pouch Cells in Parallel = 3.7V, ~1100mAh)</text>
+<rect x="98" y="655" width="130" height="240" rx="10" fill="#dfe5ee"/>
+<rect x="95" y="650" width="130" height="240" rx="10" fill="#dde3ed" stroke="#8a96a8" stroke-width="2.2"/>
+<rect x="103" y="688" width="114" height="192" rx="6" fill="#edf1f7" stroke="#c5cfde" stroke-width="1"/>
+<rect x="99" y="654" width="122" height="28" rx="5" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/>
+<text x="160.0" y="672" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#451a03">KAPTON PCM</text>
+<rect x="126" y="640" width="14" height="14" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2"/>
+<rect x="180" y="640" width="14" height="14" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2"/>
+<text x="133" y="706" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="700" fill="#d32f2f">+</text>
+<text x="187" y="706" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="700" fill="#1e293b">−</text>
+<text x="160.0" y="754" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e293b">Li-Po 1</text>
+<text x="160.0" y="784" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#1565c0">3.7V</text>
+<text x="160.0" y="810" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#334155">2.04 Wh (~550mAh)</text>
+<text x="160.0" y="834" text-anchor="middle" font-family="Consolas, monospace" font-size="12.5" fill="#64748b">602030 Flat Cell</text>
+<rect x="268" y="655" width="130" height="240" rx="10" fill="#dfe5ee"/>
+<rect x="265" y="650" width="130" height="240" rx="10" fill="#dde3ed" stroke="#8a96a8" stroke-width="2.2"/>
+<rect x="273" y="688" width="114" height="192" rx="6" fill="#edf1f7" stroke="#c5cfde" stroke-width="1"/>
+<rect x="269" y="654" width="122" height="28" rx="5" fill="#f59e0b" stroke="#b45309" stroke-width="1.2"/>
+<text x="330.0" y="672" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#451a03">KAPTON PCM</text>
+<rect x="296" y="640" width="14" height="14" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2"/>
+<rect x="350" y="640" width="14" height="14" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1.2"/>
+<text x="303" y="706" text-anchor="middle" font-family="Segoe UI, Arial" font-size="19" font-weight="700" fill="#d32f2f">+</text>
+<text x="357" y="706" text-anchor="middle" font-family="Segoe UI, Arial" font-size="21" font-weight="700" fill="#1e293b">−</text>
+<text x="330.0" y="754" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e293b">Li-Po 2</text>
+<text x="330.0" y="784" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#1565c0">3.7V</text>
+<text x="330.0" y="810" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#334155">2.04 Wh (~550mAh)</text>
+<text x="330.0" y="834" text-anchor="middle" font-family="Consolas, monospace" font-size="12.5" fill="#64748b">602030 Flat Cell</text>
+<text x="565.0" y="128" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e2430">TP4056 Type-C Charger + Protection</text>
+<text x="565.0" y="149" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#556070">(Digilog 1A USB-C Module with DW01A + 8205A Protection)</text>
+<rect x="418" y="173" width="300" height="190" rx="10" fill="#dfe5ee"/>
+<rect x="415" y="168" width="300" height="190" rx="10" fill="#1565c0" stroke="#0b3c7c" stroke-width="2.5"/>
+<rect x="391" y="227" width="56" height="72" rx="8" fill="#d4dbe5" stroke="#64748b" stroke-width="2"/>
+<rect x="393" y="239" width="9" height="48" rx="3" fill="#334155"/>
+<text x="424" y="267" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="700" fill="#1e293b">TYPE-C</text>
+<path d="M 317 263 L 379 263" stroke="#1976d2" stroke-width="4" stroke-dasharray="7,5"/>
+<polygon points="381,263 368,255 368,271" fill="#1976d2"/>
+<text x="309" y="258" text-anchor="end" font-family="Segoe UI, Arial" font-size="15" font-weight="700" fill="#1565c0">5V Type-C</text>
+<text x="309" y="277" text-anchor="end" font-family="Segoe UI, Arial" font-size="13.5" fill="#556070">Charger Cable</text>
+<rect x="489" y="236" width="66" height="46" rx="3" fill="#1e2229" stroke="#90caf9" stroke-width="1.2"/>
+<text x="522" y="263" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#f8fafc">TP4056</text>
+<rect x="579" y="220" width="44" height="28" rx="2" fill="#1e2229" stroke="#90caf9" stroke-width="1"/>
+<text x="601" y="238" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#e2e8f0">DW01</text>
+<rect x="577" y="268" width="48" height="32" rx="2" fill="#1e2229" stroke="#90caf9" stroke-width="1"/>
+<text x="601" y="288" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#e2e8f0">8205A</text>
+<rect x="489" y="192" width="16" height="10" rx="2" fill="#ff5252" stroke="#ffffff" stroke-width="1.2"/>
+<rect x="513" y="192" width="16" height="10" rx="2" fill="#38bdf8" stroke="#ffffff" stroke-width="1.2"/>
+<text x="535" y="201" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#e0f2fe">CHRG / FULL</text>
+<rect x="425" y="186" width="16" height="16" rx="2" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="433" cy="194" r="3.5" fill="#1c1f24"/>
+<circle cx="433" cy="332" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="433" cy="332" r="3.5" fill="#1c1f24"/>
+<text x="447" y="198" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#dbeafe">IN+</text>
+<text x="447" y="336" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#dbeafe">IN-</text>
+<circle cx="697" cy="198" r="9" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="697" cy="198" r="4.0" fill="#1c1f24"/>
+<text x="681" y="203" text-anchor="end" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#ffffff">OUT+</text>
+<circle cx="697" cy="242" r="9" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="697" cy="242" r="4.0" fill="#1c1f24"/>
+<text x="681" y="247" text-anchor="end" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#ffffff">B+</text>
+<circle cx="697" cy="284" r="9" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="697" cy="284" r="4.0" fill="#1c1f24"/>
+<text x="681" y="289" text-anchor="end" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#ffffff">B-</text>
+<circle cx="697" cy="328" r="9" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="697" cy="328" r="4.0" fill="#1c1f24"/>
+<text x="681" y="333" text-anchor="end" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#ffffff">OUT-</text>
+<text x="900" y="124" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e2430">2-Way Slide Switch</text>
+<text x="900" y="144" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#556070">(SPDT Power ON / OFF)</text>
+<rect x="848" y="179" width="110" height="46" rx="6" fill="#dfe5ee"/>
+<rect x="845" y="174" width="110" height="46" rx="6" fill="#d4dbe5" stroke="#5b6370" stroke-width="2.0"/>
+<rect x="863" y="185" width="74" height="24" rx="3" fill="#262b33"/>
+<rect x="899" y="187" width="34" height="20" rx="2" fill="#111317" stroke="#94a3b8" stroke-width="1"/>
+<line x1="908" y1="190" x2="908" y2="204" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="914" y1="190" x2="914" y2="204" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="920" y1="190" x2="920" y2="204" stroke="#94a3b8" stroke-width="1.5"/>
+<line x1="926" y1="190" x2="926" y2="204" stroke="#94a3b8" stroke-width="1.5"/>
+<text x="869" y="167" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="700" fill="#64748b">OFF</text>
+<text x="931" y="167" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="700" fill="#15803d">ON</text>
+<rect x="863" y="220" width="8" height="18" rx="2" fill="#94a3b8" stroke="#475569" stroke-width="1.2"/>
+<rect x="896" y="220" width="8" height="18" rx="2" fill="#94a3b8" stroke="#475569" stroke-width="1.2"/>
+<rect x="929" y="220" width="8" height="18" rx="2" fill="#94a3b8" stroke="#475569" stroke-width="1.2"/>
+<text x="863" y="254" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#94a3b8">Empty</text>
+<line x1="933" y1="297" x2="933" y2="315" stroke="#94a3b8" stroke-width="4"/>
+<line x1="933" y1="355" x2="933" y2="373" stroke="#94a3b8" stroke-width="4"/>
+<rect x="925" y="320" width="22" height="40" rx="7" fill="#dfe5ee"/>
+<rect x="922" y="315" width="22" height="40" rx="7" fill="#e2c792" stroke="#8c7243" stroke-width="1.8"/>
+<rect x="923" y="322" width="20" height="4" fill="#6d3b1a"/>
+<rect x="923" y="330" width="20" height="4" fill="#1a1a1a"/>
+<rect x="923" y="338" width="20" height="4" fill="#d32f2f"/>
+<rect x="923" y="347" width="20" height="4" fill="#d4af37"/>
+<text x="913" y="333" text-anchor="end" font-family="Segoe UI, Arial" font-size="15" font-weight="700" fill="#1e2430">R1 (1 kΩ)</text>
+<text x="913" y="350" text-anchor="end" font-family="Segoe UI, Arial" font-size="12.5" fill="#556070">LED Resistor</text>
+<line x1="913" y1="450" x2="913" y2="485" stroke="#94a3b8" stroke-width="4"/>
+<line x1="933" y1="450" x2="933" y2="485" stroke="#94a3b8" stroke-width="4"/>
+<path d="M 905 450 L 905 428 A 18 18 0 0 1 941 428 L 941 450 Z" fill="#ef4444" stroke="#991b1b" stroke-width="2"/>
+<circle cx="917" cy="424" r="5" fill="#fca5a5"/>
+<rect x="902" y="446" width="42" height="6" rx="2" fill="#dc2626" stroke="#991b1b" stroke-width="1.2"/>
+<text x="953" y="436" font-family="Segoe UI, Arial" font-size="15" font-weight="700" fill="#c62828">Power LED</text>
+<text x="953" y="453" font-family="Segoe UI, Arial" font-size="12.5" fill="#556070">(Red 5mm)</text>
+<text x="905" y="476" text-anchor="end" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#334155">− (K)</text>
+<text x="941" y="476" font-family="Segoe UI, Arial" font-size="13" font-weight="700" fill="#c62828">+ (A)</text>
+<rect x="1040" y="128" width="355" height="210" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="7,5"/>
+<text x="1217" y="153" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e2430">Wi-Fi Power Filter Caps (Near ESP 5V)</text>
+<text x="1217" y="172" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#556070">Buffers ESP-NOW Wi-Fi bursts for rock-solid 3.3V</text>
+<line x1="1128" y1="263" x2="1128" y2="305" stroke="#94a3b8" stroke-width="4"/>
+<line x1="1148" y1="263" x2="1148" y2="305" stroke="#94a3b8" stroke-width="4"/>
+<rect x="1119" y="213" width="44" height="58" rx="6" fill="#dfe5ee"/>
+<rect x="1116" y="208" width="44" height="58" rx="6" fill="#1e3a5f" stroke="#0f172a" stroke-width="1.8"/>
+<rect x="1146" y="209" width="13" height="56" rx="3" fill="#cbd5e1"/>
+<text x="1152" y="230" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="700" fill="#1e293b">−</text>
+<text x="1152" y="252" text-anchor="middle" font-family="Segoe UI, Arial" font-size="15" font-weight="700" fill="#1e293b">−</text>
+<ellipse cx="1138" cy="212" rx="19" ry="4.5" fill="#94a3b8"/>
+<text x="1131" y="244" text-anchor="middle" font-family="Segoe UI, Arial" font-size="12" font-weight="700" fill="#ffffff">100µF</text>
+<text x="1108" y="236" text-anchor="end" font-family="Segoe UI, Arial" font-size="14" font-weight="700" fill="#1e2430">C1 (Large)</text>
+<text x="1108" y="253" text-anchor="end" font-family="Segoe UI, Arial" font-size="12" fill="#556070">Bulk Energy</text>
+<text x="1121" y="283" text-anchor="end" font-family="Segoe UI, Arial" font-size="14" font-weight="700" fill="#c62828">+</text>
+<text x="1155" y="283" font-family="Segoe UI, Arial" font-size="14" font-weight="700" fill="#1e293b">−</text>
+<line x1="1262" y1="257" x2="1262" y2="305" stroke="#94a3b8" stroke-width="3.8"/>
+<line x1="1282" y1="257" x2="1282" y2="305" stroke="#94a3b8" stroke-width="3.8"/>
+<ellipse cx="1272" cy="246" rx="17" ry="18" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+<text x="1272" y="250" text-anchor="middle" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#451a03">104</text>
+<text x="1296" y="243" font-family="Segoe UI, Arial" font-size="14" font-weight="700" fill="#1e2430">C2 (100nF)</text>
+<text x="1296" y="260" font-family="Segoe UI, Arial" font-size="12" fill="#556070">HF Spike Filter</text>
+<text x="1202.5" y="439" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e2430">ESP32-C3 SuperMini</text>
+<text x="1202.5" y="459" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#556070">(USB-C Facing Up, Red Ceramic Antenna Facing Down)</text>
+<rect x="1088" y="490" width="235" height="345" rx="12" fill="#dfe5ee"/>
+<rect x="1085" y="485" width="235" height="345" rx="12" fill="#1f242d" stroke="#0f172a" stroke-width="2.5"/>
+<rect x="1160" y="467" width="85" height="44" rx="7" fill="#d4dbe5" stroke="#64748b" stroke-width="1.8"/>
+<text x="1202.5" y="494" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11.5" font-weight="700" fill="#1e293b">USB-C (Code)</text>
+<rect x="1159" y="521" width="24" height="18" rx="3" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+<circle cx="1171" cy="530" r="5.5" fill="#1e293b"/>
+<text x="1171" y="552" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#94a3b8">BOOT</text>
+<rect x="1223" y="521" width="24" height="18" rx="3" fill="#e2e8f0" stroke="#64748b" stroke-width="1"/>
+<circle cx="1235" cy="530" r="5.5" fill="#1e293b"/>
+<text x="1235" y="552" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#94a3b8">RST</text>
+<rect x="1163" y="613" width="80" height="80" rx="5" fill="#11141a" stroke="#475569" stroke-width="1.5"/>
+<text x="1203" y="649" text-anchor="middle" font-family="Consolas, monospace" font-size="13" font-weight="700" fill="#f1f5f9">ESP32-C3</text>
+<text x="1203" y="668" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#94a3b8">ESP-NOW</text>
+<rect x="1185" y="577" width="36" height="20" rx="2" fill="#11141a" stroke="#64748b" stroke-width="1"/>
+<text x="1203" y="591" text-anchor="middle" font-family="Consolas, monospace" font-size="10" fill="#cbd5e1">LDO</text>
+<rect x="1170" y="798" width="66" height="21" rx="3" fill="#dc2626" stroke="#fca5a5" stroke-width="1.2"/>
+<text x="1203" y="812" text-anchor="middle" font-family="Segoe UI, Arial" font-size="11" font-weight="700" fill="#ffffff">2.4G ANT</text>
+<rect x="1095" y="559" width="16" height="16" rx="2" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1103" cy="567" r="3.5" fill="#1c1f24"/>
+<text x="1118" y="572" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#cbd5e1">GPIO5</text>
+<circle cx="1103" cy="599" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1103" cy="599" r="3.5" fill="#1c1f24"/>
+<text x="1118" y="604" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#fde047">GPIO6</text>
+<circle cx="1103" cy="631" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1103" cy="631" r="3.5" fill="#1c1f24"/>
+<text x="1118" y="636" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#cbd5e1">GPIO7</text>
+<circle cx="1103" cy="663" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1103" cy="663" r="3.5" fill="#1c1f24"/>
+<text x="1118" y="668" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#cbd5e1">GPIO8</text>
+<circle cx="1103" cy="695" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1103" cy="695" r="3.5" fill="#1c1f24"/>
+<text x="1118" y="700" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#cbd5e1">GPIO9</text>
+<circle cx="1103" cy="727" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1103" cy="727" r="3.5" fill="#1c1f24"/>
+<text x="1118" y="732" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#cbd5e1">GPIO10</text>
+<circle cx="1103" cy="759" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1103" cy="759" r="3.5" fill="#1c1f24"/>
+<text x="1118" y="764" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#cbd5e1">GPIO20</text>
+<circle cx="1103" cy="791" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1103" cy="791" r="3.5" fill="#1c1f24"/>
+<text x="1118" y="796" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#cbd5e1">GPIO21</text>
+<circle cx="1302" cy="567" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1302" cy="567" r="3.5" fill="#1c1f24"/>
+<text x="1287" y="572" text-anchor="end" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#fca5a5">5V</text>
+<circle cx="1302" cy="599" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1302" cy="599" r="3.5" fill="#1c1f24"/>
+<text x="1287" y="604" text-anchor="end" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#cbd5e1">GND</text>
+<circle cx="1302" cy="631" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1302" cy="631" r="3.5" fill="#1c1f24"/>
+<text x="1287" y="636" text-anchor="end" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#fca5a5">3V3</text>
+<circle cx="1302" cy="663" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1302" cy="663" r="3.5" fill="#1c1f24"/>
+<text x="1287" y="668" text-anchor="end" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#cbd5e1">GPIO4</text>
+<circle cx="1302" cy="695" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1302" cy="695" r="3.5" fill="#1c1f24"/>
+<text x="1287" y="700" text-anchor="end" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#cbd5e1">GPIO3</text>
+<circle cx="1302" cy="727" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1302" cy="727" r="3.5" fill="#1c1f24"/>
+<text x="1287" y="732" text-anchor="end" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#cbd5e1">GPIO2</text>
+<circle cx="1302" cy="759" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1302" cy="759" r="3.5" fill="#1c1f24"/>
+<text x="1287" y="764" text-anchor="end" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#67e8f9">GPIO1</text>
+<circle cx="1302" cy="791" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1302" cy="791" r="3.5" fill="#1c1f24"/>
+<text x="1287" y="796" text-anchor="end" font-family="Consolas, monospace" font-size="12.5" font-weight="700" fill="#67e8f9">GPIO0</text>
+<text x="1685.0" y="471" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#1e2430">KY-023 Joystick Module</text>
+<text x="1685.0" y="491" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" fill="#c62828" font-weight="700">Fed 3.3V on "+5V" Pin (Safe 0–3.3V ADC Signals!)</text>
+<rect x="1543" y="510" width="290" height="240" rx="12" fill="#dfe5ee"/>
+<rect x="1540" y="505" width="290" height="240" rx="12" fill="#222730" stroke="#0f172a" stroke-width="2.5"/>
+<circle cx="1558" cy="523" r="8" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="1812" cy="523" r="8" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="1558" cy="727" r="8" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="1812" cy="727" r="8" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<rect x="1652" y="555" width="140" height="140" rx="8" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+<rect x="1692" y="533" width="60" height="22" rx="3" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+<rect x="1792" y="595" width="22" height="60" rx="3" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+<rect x="1704" y="695" width="36" height="22" rx="3" fill="#e2e8f0" stroke="#475569" stroke-width="1.2"/>
+<circle cx="1722" cy="706" r="6" fill="#1e293b"/>
+<circle cx="1722" cy="625" r="76" fill="#2d333f" stroke="#0f172a" stroke-width="2.5"/>
+<circle cx="1722" cy="625" r="56" fill="#373e4c" stroke="#4b5563" stroke-width="1.5"/>
+<circle cx="1706" cy="609" r="18" fill="#4b5563" fill-opacity="0.45"/>
+<rect x="1522" y="553.5" width="34" height="7" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+<rect x="1554" y="549" width="16" height="16" rx="2" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1562" cy="557" r="3.5" fill="#1c1f24"/>
+<text x="1577" y="562" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#cbd5e1">GND</text>
+<rect x="1522" y="587.5" width="34" height="7" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+<circle cx="1562" cy="591" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1562" cy="591" r="3.5" fill="#1c1f24"/>
+<text x="1577" y="596" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#fca5a5">+5V</text>
+<rect x="1522" y="621.5" width="34" height="7" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+<circle cx="1562" cy="625" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1562" cy="625" r="3.5" fill="#1c1f24"/>
+<text x="1577" y="630" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#f1f5f9">VRx</text>
+<rect x="1522" y="655.5" width="34" height="7" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+<circle cx="1562" cy="659" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1562" cy="659" r="3.5" fill="#1c1f24"/>
+<text x="1577" y="664" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#f1f5f9">VRy</text>
+<rect x="1522" y="689.5" width="34" height="7" rx="2" fill="#cbd5e1" stroke="#64748b" stroke-width="1"/>
+<circle cx="1562" cy="693" r="8" fill="#f4c430" stroke="#9e7b00" stroke-width="1.6"/>
+<circle cx="1562" cy="693" r="3.5" fill="#1c1f24"/>
+<text x="1577" y="698" font-family="Consolas, monospace" font-size="14" font-weight="700" fill="#f1f5f9">SW</text>
+<rect x="1500" y="792" width="335" height="135" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6,4"/>
+<line x1="1575" y1="857" x2="1575" y2="892" stroke="#94a3b8" stroke-width="3.6"/>
+<line x1="1595" y1="857" x2="1595" y2="892" stroke="#94a3b8" stroke-width="3.6"/>
+<ellipse cx="1585" cy="847" rx="16" ry="17" fill="#f59e0b" stroke="#b45309" stroke-width="2"/>
+<text x="1585" y="851" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#451a03">104</text>
+<text x="1613" y="843" font-family="Segoe UI, Arial" font-size="14.5" font-weight="700" fill="#1e2430">C3 (100nF Ceramic)</text>
+<text x="1613" y="862" font-family="Segoe UI, Arial" font-size="12.5" fill="#556070">Smooths 3.3V at Joystick</text>
+<text x="1613" y="879" font-family="Segoe UI, Arial" font-size="12" fill="#556070">for jitter-free ADC readings</text>
+<path d="M 133 640 L 133 600 L 303 600 L 303 640" fill="none" stroke="#ffffff" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 133 640 L 133 600 L 303 600 L 303 640" fill="none" stroke="#d32f2f" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 303 600 L 745 600 L 745 242 L 697 242" fill="none" stroke="#ffffff" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 303 600 L 745 600 L 745 242 L 697 242" fill="none" stroke="#d32f2f" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="303" cy="600" r="6.5" fill="#d32f2f" stroke="#ffffff" stroke-width="2"/>
+<path d="M 187 640 L 187 624 L 357 624 L 357 640" fill="none" stroke="#ffffff" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 187 640 L 187 624 L 357 624 L 357 640" fill="none" stroke="#475569" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 357 624 L 770 624 L 770 284 L 697 284" fill="none" stroke="#ffffff" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 357 624 L 770 624 L 770 284 L 697 284" fill="none" stroke="#475569" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="357" cy="624" r="6.5" fill="#475569" stroke="#ffffff" stroke-width="2"/>
+<path d="M 697 198 L 780 198 L 780 266 L 900 266 L 900 236" fill="none" stroke="#ffffff" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 697 198 L 780 198 L 780 266 L 900 266 L 900 236" fill="none" stroke="#ef6c00" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 933 236 L 933 266 L 1005 266 L 1005 365 L 1402 365 L 1402 567 L 1302 567" fill="none" stroke="#ffffff" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 933 236 L 933 266 L 1005 266 L 1005 365 L 1402 365 L 1402 567 L 1302 567" fill="none" stroke="#c62828" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 933 266 L 933 297" fill="none" stroke="#ffffff" stroke-width="9.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 933 266 L 933 297" fill="none" stroke="#c62828" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="933" cy="266" r="6.5" fill="#c62828" stroke="#ffffff" stroke-width="2"/>
+<path d="M 933 373 L 933 485" fill="none" stroke="#ffffff" stroke-width="9.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 933 373 L 933 485" fill="none" stroke="#ff5722" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1128 365 L 1128 305" fill="none" stroke="#ffffff" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1128 365 L 1128 305" fill="none" stroke="#c62828" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1128" cy="365" r="6.5" fill="#c62828" stroke="#ffffff" stroke-width="2"/>
+<path d="M 1262 365 L 1262 305" fill="none" stroke="#ffffff" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1262 365 L 1262 305" fill="none" stroke="#c62828" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1262" cy="365" r="6.5" fill="#c62828" stroke="#ffffff" stroke-width="2"/>
+<path d="M 697 328 L 798 328 L 798 980 L 1605 980" fill="none" stroke="#ffffff" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 697 328 L 798 328 L 798 980 L 1605 980" fill="none" stroke="#181b20" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 913 485 L 913 515 L 798 515" fill="none" stroke="#ffffff" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 913 485 L 913 515 L 798 515" fill="none" stroke="#181b20" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="798" cy="515" r="6.5" fill="#181b20" stroke="#ffffff" stroke-width="2"/>
+<path d="M 1148 305 L 1148 396 L 1425 396 L 1425 980" fill="none" stroke="#ffffff" stroke-width="9.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1148 305 L 1148 396 L 1425 396 L 1425 980" fill="none" stroke="#181b20" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1282 305 L 1282 396" fill="none" stroke="#ffffff" stroke-width="8.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1282 305 L 1282 396" fill="none" stroke="#181b20" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1282" cy="396" r="6.5" fill="#181b20" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1425" cy="980" r="6.5" fill="#181b20" stroke="#ffffff" stroke-width="2"/>
+<path d="M 1302 599 L 1425 599" fill="none" stroke="#ffffff" stroke-width="9.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1302 599 L 1425 599" fill="none" stroke="#181b20" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1425" cy="599" r="6.5" fill="#181b20" stroke="#ffffff" stroke-width="2"/>
+<path d="M 1522 557 L 1452 557 L 1452 980" fill="none" stroke="#ffffff" stroke-width="9.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1522 557 L 1452 557 L 1452 980" fill="none" stroke="#181b20" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1452" cy="980" r="6.5" fill="#181b20" stroke="#ffffff" stroke-width="2"/>
+<path d="M 1595 892 L 1595 980" fill="none" stroke="#ffffff" stroke-width="8.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1595 892 L 1595 980" fill="none" stroke="#181b20" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1595" cy="980" r="6.5" fill="#181b20" stroke="#ffffff" stroke-width="2"/>
+<path d="M 1302 631 L 1478 631 L 1478 591 L 1522 591" fill="none" stroke="#ffffff" stroke-width="9.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1302 631 L 1478 631 L 1478 591 L 1522 591" fill="none" stroke="#e91e63" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1478 591 L 1478 945 L 1575 945 L 1575 892" fill="none" stroke="#ffffff" stroke-width="8.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1478 591 L 1478 945 L 1575 945 L 1575 892" fill="none" stroke="#e91e63" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1478" cy="591" r="6.5" fill="#e91e63" stroke="#ffffff" stroke-width="2"/>
+<path d="M 1522 625 L 1500 625 L 1500 759 L 1302 759" fill="none" stroke="#ffffff" stroke-width="9.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1522 625 L 1500 625 L 1500 759 L 1302 759" fill="none" stroke="#00897b" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1522 659 L 1516 659 L 1516 791 L 1302 791" fill="none" stroke="#ffffff" stroke-width="9.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1522 659 L 1516 659 L 1516 791 L 1302 791" fill="none" stroke="#1e88e5" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1522 693 L 1440 693 L 1440 870 L 1048 870 L 1048 599 L 1103 599" fill="none" stroke="#ffffff" stroke-width="9.0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1522 693 L 1440 693 L 1440 870 L 1048 870 L 1048 599 L 1103 599" fill="none" stroke="#8e24aa" stroke-width="5.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="460.4" y="585" width="149.2" height="23" rx="6" fill="#ffffff" stroke="#d32f2f" stroke-width="1.8"/>
+<text x="535" y="601" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#d32f2f">BAT+ (3.7V–4.2V)</text>
+<rect x="464.5" y="615" width="141.0" height="23" rx="6" fill="#ffffff" stroke="#475569" stroke-width="1.8"/>
+<text x="535" y="631" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#475569">BAT− (Parallel)</text>
+<rect x="810.6" y="254" width="50.8" height="23" rx="6" fill="#ffffff" stroke="#ef6c00" stroke-width="1.8"/>
+<text x="836" y="270" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#ef6c00">OUT+</text>
+<rect x="1033.1" y="353" width="337.79999999999995" height="23" rx="6" fill="#ffffff" stroke="#c62828" stroke-width="1.8"/>
+<text x="1202" y="369" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#c62828">Switched Battery + (3.7V–4.2V → 5V Pin)</text>
+<rect x="1003.4" y="968" width="313.2" height="23" rx="6" fill="#ffffff" stroke="#181b20" stroke-width="1.8"/>
+<text x="1160" y="984" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#181b20">Common System GND (from TP4056 OUT−)</text>
+<rect x="1323.3" y="619" width="157.39999999999998" height="23" rx="6" fill="#ffffff" stroke="#e91e63" stroke-width="1.8"/>
+<text x="1402" y="635" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#e91e63">+3.3V → Joy '+5V'</text>
+<rect x="1347.9" y="729" width="108.19999999999999" height="23" rx="6" fill="#ffffff" stroke="#00897b" stroke-width="1.8"/>
+<text x="1402" y="745" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#00897b">VRx → GPIO1</text>
+<rect x="1347.9" y="761" width="108.19999999999999" height="23" rx="6" fill="#ffffff" stroke="#1e88e5" stroke-width="1.8"/>
+<text x="1402" y="777" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1e88e5">VRy → GPIO0</text>
+<rect x="1102.6" y="858" width="214.79999999999998" height="23" rx="6" fill="#ffffff" stroke="#8e24aa" stroke-width="1.8"/>
+<text x="1210" y="874" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#8e24aa">SW (Push Button) → GPIO6</text>
+<rect x="85" y="1028" width="1750" height="182" rx="14" fill="#f4f7fb" stroke="#cbd5e1" stroke-width="2"/>
+<text x="118" y="1059" font-family="Segoe UI, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#1e2430">Quick Physical Build Reference Notes:</text>
+<text x="118" y="1090" font-family="Segoe UI, Arial, sans-serif" font-size="13.8" fill="#334155"><tspan font-weight="700" fill="#0f172a">1. Parallel Batteries (1S2P):</tspan> Check both cells are within ±0.05V first, then connect (+) to (+) → TP4056 B+, and (−) to (−) → TP4056 B−.</text>
+<text x="118" y="1119" font-family="Segoe UI, Arial, sans-serif" font-size="13.8" fill="#334155"><tspan font-weight="700" fill="#0f172a">2. Protected Switch Wiring:</tspan> TP4056 OUT+ → Switch Center pin; Switch ON pin → ESP32 5V pin + R1/Power LED; TP4056 OUT− → Common System GND (leave Switch OFF pin empty).</text>
+<text x="118" y="1148" font-family="Segoe UI, Arial, sans-serif" font-size="13.8" fill="#334155"><tspan font-weight="700" fill="#0f172a">3. Joystick MUST Use 3.3V:</tspan> Wire Joystick '+5V' pin to ESP32 '3V3' pin (NEVER 5V!) so VRx (GPIO1) and VRy (GPIO0) output 0–3.3V safely into ESP32-C3 ADC1.</text>
+<text x="118" y="1177" font-family="Segoe UI, Arial, sans-serif" font-size="13.8" fill="#334155"><tspan font-weight="700" fill="#0f172a">4. Why 3 Capacitors on the PCB?</tspan> C1 (100µF large) + C2 (100nF small) sit next to ESP32 5V/GND to absorb Wi-Fi TX bursts; C3 (100nF small) sits next to Joystick 3.3V/GND to smooth ADC readings.</text>
+</svg>
