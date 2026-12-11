@@ -35,7 +35,7 @@
 
 - [x] Initialize Git repository
 - [x] Make initial commits (with `secrets.h` isolated via `.gitignore`)
-- [ ] Push repository to GitHub (`https://github.com/zeeshan716/Physical_Remote_Control`)
+- [x] Push repository to GitHub (`https://github.com/zeeshan716/Physical_Remote_Control`)
 
 ---
 
