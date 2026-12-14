@@ -15,7 +15,13 @@ The power stage uses a **single `3.7 V` (`≥ 1200 mAh`) flat LiPo battery** wir
 - **Full-time over-discharge, over-charge, and short-circuit protection** (`DW01A` + `8205A` on `OUT-`), plus USB-C charging anytime (including C-to-C cables).
 - **Safe `0–3.3 V` analog joystick range** by powering the `KY-023` joystick from the SuperMini's regulated `3V3` pin into Wi-Fi-safe `ADC1` channels (`GPIO1` and `GPIO0`).
 
-![Visual Component Wiring Diagram](media/Remote_Visual_Wiring_Diagram.png)
+![Visual Component Wiring Diagram](hardware/Remote_Visual_Wiring_Diagram.png)
+
+### Physical Prototype Build Photos
+
+| Front Side (Components) | Back Side (Point-to-Point Wiring) |
+| :---: | :---: |
+| ![Front Side](media/frontSide.jpeg) | ![Back Side](media/backSide.jpeg) |
 
 ---
 
@@ -106,8 +112,8 @@ Physical_Remote_Control/
 │       ├── compact_handheld/                    # 88x56 mm KiCad 10 project, Gerbers & 3D renders
 │       └── wide_gamepad/                        # 120x60 mm KiCad 10 project, Gerbers & 3D renders
 ├── media/
-│   ├── Remote_Visual_Wiring_Diagram.png
-│   └── Remote_Visual_Wiring_Diagram.svg
+│   ├── frontSide.jpeg                           # Physical perfboard prototype (top view)
+│   └── backSide.jpeg                            # Physical perfboard prototype (bottom wiring)
 ├── simulation/
 ├── future_additions.txt                         # V2 roadmap (Joystick #2 + GPIO2 battery monitor)
 ├── README.md

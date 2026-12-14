@@ -19,7 +19,7 @@
 ## Documentation & Diagrams
 
 - [x] Complete `README.md`
-- [x] Add visual component wiring diagram (`media/Remote_Visual_Wiring_Diagram.png`)
+- [x] Add visual component wiring diagram (`hardware/Remote_Visual_Wiring_Diagram.png`)
 - [x] Export KiCad PDFs, BOMs, Gerbers, and 3D renders
 - [x] Log V2 roadmap items in `future_additions.txt`
 
@@ -27,7 +27,7 @@
 
 ## Media
 
-- [ ] Add final hardware photos & demo video to `media/`
+- [x] Add final hardware photos (`media/frontSide.jpeg`, `media/backSide.jpeg`) & demo video to `media/`
 
 ---
 
