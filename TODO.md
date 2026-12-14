@@ -11,7 +11,7 @@
 - [x] Verify power & charging architecture (`1S 3.7 V ≥ 1200 mAh` LiPo + `TP4056` Type-C with protection + 2-way `ON/OFF` switch)
 - [x] Assemble and test physical power & switching circuit on perfboard (zero OFF LED leakage verified)
 - [x] Design custom KiCad 10 schematics & dual PCBs (`compact_handheld` 88×56 mm & `wide_gamepad` 120×60 mm — 0 ERC / 0 DRC violations)
-- [x] Complete initial firmware (`ESP32-C3 SuperMini` + `ESP-NOW` transmitter in `code/firmware/Remote_Transmitter_ESP32C3/`)
+- [x] Complete initial firmware (`ESP32-C3 SuperMini` + `ESP-NOW` transmitter in `code/firmware/Remote_Transmitter_ESP32C3/` and simple RC receiver in `code/firmware/RC_Receiver_ESP32/`)
 - [ ] Flash ESP-NOW firmware to remote ESP32-C3 SuperMini and test live telemetry with receiver
 
 ---

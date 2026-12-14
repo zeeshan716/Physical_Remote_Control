@@ -62,7 +62,7 @@ With the SuperMini's **USB-C port facing UP** and **red ceramic antenna facing D
 
 ## Firmware Setup & Upload (`Arduino IDE` / `Arduino CLI`)
 
-### 1. Configure `secrets.h`
+### 1. Transmitter (`ESP32-C3 SuperMini` Remote)
 1. Go to [`code/firmware/Remote_Transmitter_ESP32C3/`](code/firmware/Remote_Transmitter_ESP32C3/).
 2. Copy `secrets.example.h` to `secrets.h` (kept out of Git via `.gitignore`):
    ```cpp
@@ -74,9 +74,15 @@ With the SuperMini's **USB-C port facing UP** and **red ceramic antenna facing D
    static const uint8_t RECEIVER_MAC[6]      = {0xAA, 0xEE, 0xDD, 0xCC, 0xBB, 0x02};
    #define ESPNOW_WIFI_CHANNEL 0
    ```
-3. Set `RECEIVER_MAC` to your robot/receiver ESP32's MAC address (or keep `USE_CUSTOM_MAC true` if your receiver uses `{0xAA, 0xEE, 0xDD, 0xCC, 0xBB, 0x02}`).
+3. Set `RECEIVER_MAC` to your robot/receiver ESP32's MAC address (or keep `USE_CUSTOM_MAC true` if using the matching RC receiver sketch below).
 
-### 2. Arduino IDE Board Settings
+### 2. Simple RC Receiver (`Forward / Backward / Left / Right / Stop`)
+1. Go to [`code/firmware/RC_Receiver_ESP32/`](code/firmware/RC_Receiver_ESP32/).
+2. Copy `secrets.example.h` to `secrets.h` (matching the transmitter's custom MAC pair `{0xAA, 0xEE, 0xDD, 0xCC, 0xBB, 0x02}` out of the box).
+3. Wire your 2-motor H-bridge (`L298N` / `TB6612FNG` / `MX1508`) to the default ESP32 pins (`IN1 = GPIO26`, `IN2 = GPIO27`, `IN3 = GPIO14`, `IN4 = GPIO12`, plus optional PWM `ENA/ENB`) and upload `RC_Receiver_ESP32.ino` to any ESP32 board.
+   - Includes a **`400 ms` safety failsafe** (automatically stops motors if the remote switches off or loses signal) and axis invert/swap flags (`INVERT_X_AXIS`, `INVERT_Y_AXIS`, `SWAP_XY_AXES`).
+
+### 3. Arduino IDE Board Settings (Transmitter)
 | Setting | Value |
 |---------|-------|
 | **Board** | `ESP32C3 Dev Module` |
@@ -102,8 +108,11 @@ Two DRC/ERC-clean (`0` errors, `0` warnings) 2-layer KiCad 10 designs + producti
 Physical_Remote_Control/
 ├── code/
 │   └── firmware/
-│       └── Remote_Transmitter_ESP32C3/
-│           ├── Remote_Transmitter_ESP32C3.ino   # ESP32-C3 SuperMini ESP-NOW transmitter
+│       ├── Remote_Transmitter_ESP32C3/
+│       │   ├── Remote_Transmitter_ESP32C3.ino   # ESP32-C3 SuperMini ESP-NOW transmitter
+│       │   └── secrets.example.h                # Safe template for MAC addresses (copy to secrets.h)
+│       └── RC_Receiver_ESP32/
+│           ├── RC_Receiver_ESP32.ino            # Simple Forward/Backward/Left/Right RC receiver
 │           └── secrets.example.h                # Safe template for MAC addresses (copy to secrets.h)
 ├── docs/                                        # Design notes & calculations
 ├── hardware/
