@@ -96,6 +96,8 @@ With the SuperMini's **USB-C port facing UP** and **red ceramic antenna facing D
 
 ## Custom KiCad 10 Schematics & Dual PCB Designs
 
+> **Untested Hardware Notice:** While both KiCad 10 designs pass automated ERC and DRC checks (`0` errors, `0` warnings), **I have not fabricated, printed, or physically tested these PCBs yet.** They are shared as an initial starting point and may still contain layout, footprint, or ergonomic flaws that I plan to verify and improve in future revisions. Always inspect footprints against your physical modules (especially the `TP4056` pad spacing) before ordering.
+
 Two DRC/ERC-clean (`0` errors, `0` warnings) 2-layer KiCad 10 designs + production Gerbers, BOMs, PDFs, and 3D renders are included under [`hardware/kicad_designs/`](hardware/kicad_designs/):
 1. **[`compact_handheld/`](hardware/kicad_designs/compact_handheld/):** Compact `88 × 56 mm` single-stick handheld carrier PCB.
 2. **[`wide_gamepad/`](hardware/kicad_designs/wide_gamepad/):** Ergonomic `120 × 60 mm` two-hand gamepad carrier PCB with room reserved on the right side for V2 expansion.
